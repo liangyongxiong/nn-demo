@@ -1,0 +1,32 @@
+# gitignore configuration
+
+### OSX ###
+*.DS_Store
+
+### Vim ###
+*.swp
+
+### VSCode ###
+.vscode
+
+### Python ###
+*.pyc
+*.pyo
+*.pyd
+__pycache__
+.pytest_cache
+.coverage
+*.egg-info
+
+### Pid ###
+*.pid
+
+### Log ###
+nohup.out
+*.log
+
+### Project ###
+/tmp/
+/log/
+/store/
+
