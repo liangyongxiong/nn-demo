@@ -122,7 +122,7 @@ class Script:
             logger.info(f'epoch {str(epoch+1).zfill(3)} checkpoint saved')
 
     def do_eval(self, epoch=1):
-        checkpoint = torch.load(f'{self.store_dir}/model/alexnet-epoch-{str(epoch).zfill(3)}.pt')
+        checkpoint = torch.load(f'{self.store_dir}/model/alexnet-epoch-{str(epoch).zfill(3)}.pt', weights_only=False)
         model = AlexNet(**checkpoint['init']).to(self.device)
         model.load_state_dict(checkpoint['model'])
         criterion = nn.CrossEntropyLoss().to(self.device)
